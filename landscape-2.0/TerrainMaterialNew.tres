@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dx7m6jb3qj4ay"]
+
+[ext_resource type="Texture2D" uid="uid://cqjptomfu4lo3" path="res://landscape/Terrain003_4K_Color.png" id="1_0olfp"]
+[ext_resource type="Texture2D" uid="uid://d1od5erydd3l3" path="res://landscape/Terrain003_4K_Details.png" id="2_w5k32"]
+[ext_resource type="Texture2D" uid="uid://b55swcc4u6y80" path="res://landscape/Terrain003_4K_NM2.png" id="3_w5k32"]
+[ext_resource type="Texture2D" uid="uid://ukprp317jmha" path="res://landscape/Terrain003_4K_Protrusion.png" id="4_0qdwg"]
+
+[resource]
+albedo_texture = ExtResource("1_0olfp")
+roughness_texture = ExtResource("4_0qdwg")
+normal_enabled = true
+normal_texture = ExtResource("3_w5k32")
+detail_enabled = true
+detail_blend_mode = 3
+detail_albedo = ExtResource("2_w5k32")

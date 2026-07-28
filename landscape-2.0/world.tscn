@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://c7rgvdyvnefjo"]
+
+[ext_resource type="Script" uid="uid://5q6uyepa2gyq" path="res://TerrainGenerator.gd" id="1_f3sb7"]
+[ext_resource type="Material" uid="uid://dx7m6jb3qj4ay" path="res://TerrainMaterialNew.tres" id="1_tlwt5"]
+[ext_resource type="Script" uid="uid://e46wqpbl8e6s" path="res://CameraController.gd" id="2_fj7yv"]
+[ext_resource type="Texture2D" uid="uid://b4dtaa8vw87g7" path="res://landscape/qwantani_moon_noon_puresky_2k.hdr" id="4_036b0"]
+[ext_resource type="PackedScene" uid="uid://c5dguqx4bsnxw" path="res://water.tscn" id="4_aqk2v"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_qi1wl"]
+panorama = ExtResource("4_036b0")
+
+[sub_resource type="Sky" id="Sky_036b0"]
+sky_material = SubResource("PanoramaSkyMaterial_qi1wl")
+
+[sub_resource type="Environment" id="Environment_aqk2v"]
+background_mode = 2
+background_energy_multiplier = 0.29
+sky = SubResource("Sky_036b0")
+ambient_light_source = 3
+ambient_light_energy = 0.5
+reflected_light_source = 2
+sdfgi_min_cell_size = 0.5
+fog_mode = 1
+fog_density = 0.005
+fog_depth_begin = 0.0
+fog_depth_end = 300.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2l24s"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_5t3pm"]
+size = Vector3(10, 10, 10)
+
+[node name="World" type="Node3D" unique_id=616287248]
+
+[node name="Terrain" type="MeshInstance3D" parent="." unique_id=535352999]
+material_override = ExtResource("1_tlwt5")
+script = ExtResource("1_f3sb7")
+
+[node name="PlayerCamera" type="Camera3D" parent="." unique_id=532929544 node_paths=PackedStringArray("terrain_generator")]
+script = ExtResource("2_fj7yv")
+terrain_generator = NodePath("../Terrain")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1943657356]
+transform = Transform3D(0.9890158, -0.060590476, -0.13481991, 0, 0.91212004, -0.40992302, 0.14780939, 0.40542036, 0.9021012, 0, 60.2578, 0)
+light_color = Color(1, 0.94509804, 0.8156863, 1)
+light_energy = 0.7
+shadow_enabled = true
+shadow_bias = 0.2
+shadow_blur = 2.5
+directional_shadow_max_distance = 300.0
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1174114467]
+environment = SubResource("Environment_aqk2v")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=624891475]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 20.673145, 0)
+visible = false
+material_override = SubResource("StandardMaterial3D_2l24s")
+mesh = SubResource("BoxMesh_5t3pm")
+
+[node name="WaterRoot" parent="." unique_id=1032897247 instance=ExtResource("4_aqk2v")]
