@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://5q6uyepa2gyq" path="res://TerrainGenerator.gd" id="1_f3sb7"]
 [ext_resource type="Material" uid="uid://dx7m6jb3qj4ay" path="res://TerrainMaterialNew.tres" id="1_tlwt5"]
 [ext_resource type="Script" uid="uid://e46wqpbl8e6s" path="res://CameraController.gd" id="2_fj7yv"]
-[ext_resource type="Texture2D" uid="uid://b4dtaa8vw87g7" path="res://landscape/qwantani_moon_noon_puresky_2k.hdr" id="4_036b0"]
+[ext_resource type="Texture2D" uid="uid://bfu6ujikp736x" path="res://landscape/NEW_dimmed.hdr" id="4_036b0"]
 [ext_resource type="PackedScene" uid="uid://c5dguqx4bsnxw" path="res://water.tscn" id="4_aqk2v"]
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_qi1wl"]

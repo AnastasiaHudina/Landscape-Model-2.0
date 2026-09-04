@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://c2mln1jnibl6k"
+
+[deps]
+
+files=["res://startrek/data/stars_qwantani.y.translation", "res://startrek/data/stars_qwantani.area.translation", "res://startrek/data/stars_qwantani.luminance.translation", "res://startrek/data/stars_qwantani.R.translation", "res://startrek/data/stars_qwantani.G.translation", "res://startrek/data/stars_qwantani.B.translation"]
+
+source_file="res://startrek/data/stars_qwantani.csv"
+dest_files=["res://startrek/data/stars_qwantani.y.translation", "res://startrek/data/stars_qwantani.area.translation", "res://startrek/data/stars_qwantani.luminance.translation", "res://startrek/data/stars_qwantani.R.translation", "res://startrek/data/stars_qwantani.G.translation", "res://startrek/data/stars_qwantani.B.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true
